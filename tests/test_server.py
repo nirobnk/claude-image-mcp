@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""End-to-end tests for imagegen-bridge using a fake Codex CLI (no quota used).
+"""End-to-end tests for claude-image-mcp using a fake Codex CLI (no quota used).
 
 Run: python3 tests/test_server.py
 """

@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/icon.png" width="120" alt="imagegen-bridge logo"></p>
+<p align="center"><img src="assets/icon.png" width="120" alt="claude-image-mcp logo"></p>
 
-# imagegen-bridge: Image Generation MCP Server for Claude (ChatGPT / GPT Image via Codex CLI, no API key)
+# claude-image-mcp: Image Generation MCP Server for Claude (ChatGPT / GPT Image via Codex CLI, no API key)
 
-[![tests](https://github.com/OWNER/imagegen-bridge/actions/workflows/test.yml/badge.svg)](https://github.com/OWNER/imagegen-bridge/actions/workflows/test.yml)
+[![tests](https://github.com/nirobnk/claude-image-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/nirobnk/claude-image-mcp/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![MCP server](https://img.shields.io/badge/MCP-server-blue)
 ![Claude plugin](https://img.shields.io/badge/Claude-plugin-orange)
@@ -12,7 +12,7 @@
 (GPT Image), using your existing ChatGPT Plus/Pro subscription instead of the OpenAI API.**
 
 Claude can't make images by itself. The OpenAI Codex CLI can, and it runs on your
-ChatGPT subscription. `imagegen-bridge` is a free, open-source **MCP server and Claude
+ChatGPT subscription. `claude-image-mcp` is a free, open-source **MCP server and Claude
 plugin** that connects the two: Claude asks, Codex makes the image with ChatGPT image
 generation (`$imagegen`, gpt-image), and the file is saved on your computer.
 
@@ -26,7 +26,7 @@ generation (`$imagegen`, gpt-image), and the file is saved on your computer.
 
 ## How it saves Claude usage
 
-| Without it | With imagegen-bridge |
+| Without it | With claude-image-mcp |
 |---|---|
 | Claude writes long, detailed prompts | Claude sends a 1-2 sentence brief. ChatGPT writes the detailed prompt on your ChatGPT quota. |
 | Claude describes the same character every time | **Presets** store a character, style and reference images once. |
@@ -47,12 +47,12 @@ generation (`$imagegen`, gpt-image), and the file is saved on your computer.
 **Claude Code:**
 
 ```
-/plugin marketplace add OWNER/imagegen-bridge
-/plugin install imagegen-bridge@imagegen-bridge
+/plugin marketplace add nirobnk/claude-image-mcp
+/plugin install claude-image-mcp@claude-image-mcp
 ```
 
-**Claude desktop app:** download this repo as a ZIP, rename it to `imagegen-bridge.plugin`,
-and add it from the Plugins page. Or add the marketplace `OWNER/imagegen-bridge`.
+**Claude desktop app:** download this repo as a ZIP, rename it to `claude-image-mcp.plugin`,
+and add it from the Plugins page. Or add the marketplace `nirobnk/claude-image-mcp`.
 
 Restart Claude, then ask: *"Make an image of a lighthouse at sunset, 16:9."*
 
@@ -112,7 +112,7 @@ The tests use a fake Codex, so they don't use your quota.
 ## FAQ
 
 **Can Claude generate images?**
-Not on its own. With imagegen-bridge, Claude Desktop and Claude Code can generate and edit
+Not on its own. With claude-image-mcp, Claude Desktop and Claude Code can generate and edit
 images through ChatGPT image generation on your own computer.
 
 **How do I use ChatGPT image generation without an OpenAI API key?**

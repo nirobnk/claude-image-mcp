@@ -1,5 +1,5 @@
 {
-  "name": "imagegen-bridge",
+  "name": "claude-image-mcp",
   "owner": {
     "name": "Buddhika Niroshan Kumarasinghe",
     "url": "https://niroshan.me"
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "imagegen-bridge",
+      "name": "claude-image-mcp",
       "source": "./",
       "description": "Generate and edit images in Claude with ChatGPT image generation (GPT Image) via the Codex CLI. No OpenAI API key.",
       "version": "1.0.0",

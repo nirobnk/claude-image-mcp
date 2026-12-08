@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""imagegen-bridge - local MCP server (stdio) + command line tool.
+"""claude-image-mcp - local MCP server (stdio) + command line tool.
 
 Makes images with ChatGPT's image model through the Codex CLI ($imagegen),
 on the user's ChatGPT plan (no OpenAI API key).
@@ -30,7 +30,7 @@ import threading
 import time
 import uuid
 
-SERVER_NAME = "imagegen-bridge"
+SERVER_NAME = "claude-image-mcp"
 SERVER_VERSION = "1.0.0"
 PROTOCOL_VERSION = "2024-11-05"
 
@@ -484,7 +484,7 @@ def serve():
 # ---------------------------------------------------------------- CLI
 
 def cli():
-    ap = argparse.ArgumentParser(prog="imagegen-bridge", description="Make images with ChatGPT image generation via the Codex CLI. No Claude needed.")
+    ap = argparse.ArgumentParser(prog="claude-image-mcp", description="Make images with ChatGPT image generation via the Codex CLI. No Claude needed.")
     ap.add_argument("brief", nargs="?", help="short idea for the image")
     ap.add_argument("--preset", "-p")
     ap.add_argument("--text", "-t", help="exact text to show in the image")
