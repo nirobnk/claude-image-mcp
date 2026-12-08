@@ -30,7 +30,7 @@ import threading
 import time
 import uuid
 
-SERVER_NAME = "image-gen-for-claude"
+SERVER_NAME = "imagegen-bridge"
 SERVER_VERSION = "1.0.0"
 PROTOCOL_VERSION = "2024-11-05"
 
@@ -484,7 +484,7 @@ def serve():
 # ---------------------------------------------------------------- CLI
 
 def cli():
-    ap = argparse.ArgumentParser(prog="image-gen-for-claude", description="Make images with ChatGPT image generation via the Codex CLI. No Claude needed.")
+    ap = argparse.ArgumentParser(prog="imagegen-bridge", description="Make images with ChatGPT image generation via the Codex CLI. No Claude needed.")
     ap.add_argument("brief", nargs="?", help="short idea for the image")
     ap.add_argument("--preset", "-p")
     ap.add_argument("--text", "-t", help="exact text to show in the image")
