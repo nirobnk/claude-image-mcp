@@ -1,5 +1,5 @@
 {
-  "name": "claude-image-mcp",
+  "name": "image-gen-for-claude",
   "version": "1.0.0",
   "description": "Image generation MCP server for Claude: generate and edit images in Claude Desktop and Claude Code with ChatGPT image generation (GPT Image) via the Codex CLI, on your own ChatGPT plan. No OpenAI API key.",
   "author": {

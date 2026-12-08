@@ -48,10 +48,10 @@ generation (`$imagegen`, gpt-image), and the file is saved on your computer.
 
 ```
 /plugin marketplace add nirobnk/claude-image-mcp
-/plugin install claude-image-mcp@claude-image-mcp
+/plugin install image-gen-for-claude@image-gen-for-claude
 ```
 
-**Claude desktop app:** download this repo as a ZIP, rename it to `claude-image-mcp.plugin`,
+**Claude desktop app:** download this repo as a ZIP, rename it to `image-gen-for-claude.plugin`,
 and add it from the Plugins page. Or add the marketplace `nirobnk/claude-image-mcp`.
 
 Restart Claude, then ask: *"Make an image of a lighthouse at sunset, 16:9."*

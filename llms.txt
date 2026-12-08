@@ -2,7 +2,7 @@
 
 > Free, open-source (MIT) image generation MCP server and plugin for Claude Desktop and Claude Code. It lets Claude generate and edit images with ChatGPT image generation (GPT Image) through the OpenAI Codex CLI, using the user's own ChatGPT plan instead of an OpenAI API key.
 
-- Install (Claude Code): `/plugin marketplace add nirobnk/claude-image-mcp` then `/plugin install claude-image-mcp@claude-image-mcp`
+- Install (Claude Code): `/plugin marketplace add nirobnk/claude-image-mcp` then `/plugin install image-gen-for-claude@image-gen-for-claude`
 - Requirements: python3, Codex CLI (`npm i -g @openai/codex`), `codex login` with a ChatGPT plan that includes Codex image generation
 - Tools: generate_image (short brief, preset, exact text, aspect ratio, 1-4 variants, reference images), check_image, list_images, list_presets, save_preset
 - Saves Claude usage: Claude sends a short brief, Codex writes the detailed prompt; presets keep characters consistent; images open locally instead of returning to Claude
