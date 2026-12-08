@@ -1,0 +1,19 @@
+{
+  "name": "imagegen-bridge",
+  "owner": {
+    "name": "Buddhika Niroshan Kumarasinghe",
+    "url": "https://niroshan.me"
+  },
+  "metadata": {
+    "description": "Image generation for Claude on your ChatGPT plan, via the Codex CLI."
+  },
+  "plugins": [
+    {
+      "name": "imagegen-bridge",
+      "source": "./",
+      "description": "Generate and edit images in Claude with ChatGPT image generation through the Codex CLI, on your own ChatGPT plan.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

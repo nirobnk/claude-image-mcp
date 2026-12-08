@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "imagegen-bridge": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/server.py"
+      ],
+      "env": {
+        "IMAGE_OUTPUT_DIR": "~/codex-images",
+        "OPEN_IMAGES": "1",
+        "MAX_PARALLEL": "2"
+      }
+    }
+  }
+}

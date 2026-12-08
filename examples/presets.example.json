@@ -1,0 +1,15 @@
+{
+  "farmer": {
+    "character": "an elderly American farmer in his 70s, white beard, straw hat, denim overalls over a plaid shirt",
+    "style": "warm painterly oil-painting illustration, nostalgic Americana, earthy colors",
+    "aspect_ratio": "4:5",
+    "reference_images": [
+      "references/farmer.png"
+    ],
+    "notes": "Optional: put a character sheet at ~/codex-images/references/farmer.png, or remove reference_images."
+  },
+  "retro-poster": {
+    "style": "1950s retro travel poster, flat screen-print colors, bold simple shapes, paper grain",
+    "aspect_ratio": "2:3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "imagegen-bridge",
+  "version": "1.0.0",
+  "description": "Generate and edit images in Claude with ChatGPT image generation through the Codex CLI, on your own ChatGPT plan. No OpenAI API key. Built to use as little Claude usage as possible.",
+  "author": {
+    "name": "Buddhika Niroshan Kumarasinghe",
+    "url": "https://niroshan.me"
+  },
+  "homepage": "https://github.com/OWNER/imagegen-bridge",
+  "repository": "https://github.com/OWNER/imagegen-bridge",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "image generation",
+    "codex",
+    "chatgpt",
+    "gpt-image",
+    "mcp",
+    "claude"
+  ]
+}
