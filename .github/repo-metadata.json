@@ -1,0 +1,26 @@
+{
+  "description": "Image generation MCP server & plugin for Claude Desktop and Claude Code: create and edit images with ChatGPT (GPT Image) via Codex CLI, on your ChatGPT plan. No OpenAI API key.",
+  "homepage": "https://github.com/OWNER/imagegen-bridge",
+  "topics": [
+    "claude",
+    "claude-code",
+    "claude-desktop",
+    "claude-plugin",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "image-generation",
+    "ai-image-generator",
+    "text-to-image",
+    "chatgpt",
+    "gpt-image",
+    "openai-codex",
+    "codex-cli",
+    "no-api-key",
+    "ai-tools",
+    "python",
+    "llm-tools",
+    "generative-ai",
+    "dall-e-alternative"
+  ]
+}

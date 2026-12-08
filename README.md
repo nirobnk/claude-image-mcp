@@ -1,10 +1,20 @@
-# imagegen-bridge
+<p align="center"><img src="assets/icon.png" width="120" alt="imagegen-bridge logo"></p>
 
-**Image generation for Claude, on your own ChatGPT plan.**
+# imagegen-bridge: Image Generation MCP Server for Claude (ChatGPT / GPT Image via Codex CLI, no API key)
+
+[![tests](https://github.com/OWNER/imagegen-bridge/actions/workflows/test.yml/badge.svg)](https://github.com/OWNER/imagegen-bridge/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![MCP server](https://img.shields.io/badge/MCP-server-blue)
+![Claude plugin](https://img.shields.io/badge/Claude-plugin-orange)
+![No API key](https://img.shields.io/badge/OpenAI_API_key-not_needed-brightgreen)
+
+**Generate and edit images in Claude Desktop and Claude Code with ChatGPT image generation
+(GPT Image), using your existing ChatGPT Plus/Pro subscription instead of the OpenAI API.**
 
 Claude can't make images by itself. The OpenAI Codex CLI can, and it runs on your
-ChatGPT subscription. `imagegen-bridge` connects the two: Claude asks, Codex makes
-the image with ChatGPT image generation, and the file is saved on your computer.
+ChatGPT subscription. `imagegen-bridge` is a free, open-source **MCP server and Claude
+plugin** that connects the two: Claude asks, Codex makes the image with ChatGPT image
+generation (`$imagegen`, gpt-image), and the file is saved on your computer.
 
 - No OpenAI API key and no per-image API bill.
 - Each user runs it with **their own** Codex login on **their own** computer.
@@ -98,6 +108,43 @@ python3 tests/test_server.py
 ```
 
 The tests use a fake Codex, so they don't use your quota.
+
+## FAQ
+
+**Can Claude generate images?**
+Not on its own. With imagegen-bridge, Claude Desktop and Claude Code can generate and edit
+images through ChatGPT image generation on your own computer.
+
+**How do I use ChatGPT image generation without an OpenAI API key?**
+Install the Codex CLI, run `codex login` with your ChatGPT account, then install this plugin.
+Images are made on your ChatGPT plan, not billed per image through the API.
+
+**Is this a free alternative to the DALL-E / GPT Image API in Claude?**
+The tool is free and open source (MIT). Image generation uses your existing ChatGPT
+subscription's Codex usage limits, so there is no extra per-image API cost.
+
+**Does it work with Claude Desktop, Claude Code, Cursor or other MCP clients?**
+It's a standard stdio MCP server, so it works with Claude Desktop and Claude Code, and with
+other MCP clients such as Cursor, Windsurf or VS Code. Point them at `python3 server/server.py`.
+
+**Can I keep the same character across many images?**
+Yes. Save a preset with a character reference sheet, then every image uses it as a reference.
+This is useful for AI influencer posts, comics, mascots and social media pages.
+
+**Does the ChatGPT Free plan work?**
+It depends on whether your plan includes Codex image generation. Paid plans such as Plus and Pro do.
+
+## Use cases
+
+Social media post images, Facebook and Instagram posts, YouTube thumbnails, blog headers,
+comic panels with speech bubbles, consistent AI characters, product mockups, posters and
+app assets, all made from a chat with Claude.
+
+## Related
+
+[OpenAI Codex CLI](https://github.com/openai/codex) ·
+[Model Context Protocol](https://modelcontextprotocol.io) ·
+[Claude Code plugins](https://docs.claude.com/en/docs/claude-code/plugins)
 
 ## Responsible use
 
